@@ -2,9 +2,9 @@ Welcome to the classic-luxury-watches wiki!
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Classic Luxury Watches</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Classic Luxury Watches | Timeless Elegance</title>
   <style>
     body {
       margin: 0;
@@ -31,9 +31,30 @@ Welcome to the classic-luxury-watches wiki!
       margin-left: 20px;
       font-weight: 500;
     }
+    .title-page {
+      text-align: center;
+      background-color: #fff;
+      padding: 60px 20px;
+    }
+    .title-page img {
+      max-width: 400px;
+      width: 90%;
+      margin-bottom: 20px;
+    }
+    .title-page h2 {
+      font-size: 36px;
+      margin: 10px 0;
+      color: #222;
+    }
+    .title-page p {
+      font-size: 18px;
+      color: #555;
+      max-width: 700px;
+      margin: 0 auto;
+    }
     .hero {
-      background: url('https://images.unsplash.com/photo-1507238691726-5fe492a1cf7d?auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
-      height: 90vh;
+      background: url('https://images.unsplash.com/photo-1616627981832-07f1d5d90d6b?auto=format&fit=crop&w=1500&q=80') no-repeat center center/cover;
+      height: 70vh;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -99,25 +120,34 @@ Welcome to the classic-luxury-watches wiki!
     </nav>
   </header>
 
-  <section class="hero">
-    <h2>Timeless Elegance, Redefined</h2>
+  <!-- Title Page Section -->
+  <section class="title-page">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Rolex_logo.svg/2560px-Rolex_logo.svg.png" alt="Rolex Logo" />
+    <h2>Welcome to Classic Luxury Watches</h2>
+    <p>Discover timeless craftsmanship with our curated selection of luxury timepieces, including iconic brands like Rolex, Omega, and Patek Philippe.</p>
   </section>
 
+  <!-- Hero Section with Rolex-style Watch Image -->
+  <section class="hero">
+    <h2>Elegance in Every Second</h2>
+  </section>
+
+  <!-- Featured Products -->
   <section class="featured">
     <h3>Featured Watches</h3>
     <div class="products">
       <div class="product">
-        <img src="https://images.unsplash.com/photo-1546884887-8b2c6c2a5a67?auto=format&fit=crop&w=500&q=60" alt="Watch 1">
+        <img src="https://images.unsplash.com/photo-1546884887-8b2c6c2a5a67?auto=format&fit=crop&w=500&q=60" alt="Classic Chronograph">
         <h4>Classic Chronograph</h4>
         <p>$2,495</p>
       </div>
       <div class="product">
-        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=500&q=60" alt="Watch 2">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=500&q=60" alt="Elegant Leather">
         <h4>Elegant Leather</h4>
         <p>$1,850</p>
       </div>
       <div class="product">
-        <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=500&q=60" alt="Watch 3">
+        <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=500&q=60" alt="Modern Minimalist">
         <h4>Modern Minimalist</h4>
         <p>$3,200</p>
       </div>
@@ -130,3 +160,4 @@ Welcome to the classic-luxury-watches wiki!
 
 </body>
 </html>
+
